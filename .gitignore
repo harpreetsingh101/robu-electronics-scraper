@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Downloaded images and PDFs
+downloads/
+
+# Logs
+logs/
+*.log
+
+# SQLite database
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
